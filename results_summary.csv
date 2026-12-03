@@ -1,0 +1,5 @@
+scenario,all_ready_h,all_ready_ci95,avg_dwell_h,avg_dwell_ci95,p90_dwell_h,ready_within_24h,constraint,constraint_util,util_Unload,util_Inspect,util_Install,util_Wash,util_Load
+Baseline,47.4,1.6,17.3,0.4,35.9,0.63,Install,0.992,0.165,0.539,0.992,0.405,0.438
++2 install bays,30.6,0.4,12.9,0.2,27.0,0.764,Install,0.968,0.241,0.79,0.968,0.594,0.642
+Cross-train 1 loader,34.9,0.4,15.0,0.2,30.6,0.679,Install,0.975,0.202,0.663,0.975,0.497,0.809
+Night shift on install,33.7,0.6,15.5,0.2,28.6,0.63,Install,0.974,0.212,0.695,0.974,0.523,0.565

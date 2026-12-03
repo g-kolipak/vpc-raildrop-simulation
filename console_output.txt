@@ -1,0 +1,10 @@
+
+30 replications per scenario (illustrative data)
+
+Scenario                     All ready (h)   Avg dwell (h)  Ready <=24h  Constraint
+Baseline                      47.4 ± 1.6      17.3 ± 0.4        63%    Install 99%
++2 install bays               30.6 ± 0.4      12.9 ± 0.2        76%    Install 97% (-35%)
+Cross-train 1 loader          34.9 ± 0.4      15.0 ± 0.2        68%    Install 98% (-26%)
+Night shift on install        33.7 ± 0.6      15.5 ± 0.2        63%    Install 97% (-29%)
+
+Wrote results_summary.csv, results_by_replication.csv and 3 charts.
